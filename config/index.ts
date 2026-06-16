@@ -1,22 +1,26 @@
 import type { Metadata } from "next";
 
 export const siteConfig: Metadata = {
-  title: "Lingo",
+  title: "DokuGo - Learn Japanese, English, Chinese, Korean",
   description:
-    "Interactive platform for language learning with lessons, quizzes, and progress tracking.",
+    "Gamified language learning app for Vietnamese learners. Learn Japanese, English, Chinese, and Korean through short daily battles and challenges.",
   keywords: [
     "reactjs",
     "nextjs",
     "vercel",
     "react",
-    "duolingo-clone",
-    "learn-language",
+    "language-learning",
+    "gamified-learning",
+    "japanese",
+    "english",
+    "chinese",
+    "korean",
+    "dokugo",
     "shadcn",
     "shadcn-ui",
     "radix-ui",
     "cn",
     "clsx",
-    "lingo",
     "postgresql",
     "sonner",
     "drizzle",
@@ -39,12 +43,12 @@ export const siteConfig: Metadata = {
     "css",
   ] as Array<string>,
   authors: {
-    name: "Sanidhya Kumar Verma",
-    url: "https://github.com/sanidhyy",
+    name: "DokuGo Team",
+    url: "https://github.com/yourusername",
   },
 } as const;
 
 export const links = {
-  sourceCode: "https://github.com/sanidhyy/duolingo-clone",
-  email: "sanidhya.verma12345@gmail.com",
+  sourceCode: "https://github.com/yourusername/dokugo",
+  email: "contact@dokugo.app",
 } as const;

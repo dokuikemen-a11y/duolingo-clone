@@ -26,7 +26,12 @@ const main = async () => {
     // Insert courses
     const courses = await db
       .insert(schema.courses)
-      .values([{ title: "Spanish", imageSrc: "/es.svg" }])
+      .values([
+        { title: "Japanese", imageSrc: "/jp.svg" },
+        { title: "English", imageSrc: "/en.svg" },
+        { title: "Chinese", imageSrc: "/cn.svg" },
+        { title: "Korean", imageSrc: "/kr.svg" },
+      ])
       .returning();
 
     // For each course, insert units

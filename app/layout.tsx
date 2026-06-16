@@ -13,7 +13,7 @@ import "./globals.css";
 const font = Nunito({ subsets: ["latin"] });
 
 export const viewport: Viewport = {
-  themeColor: "#22C55E",
+  themeColor: "#1e3a8a",
 };
 
 export const metadata: Metadata = siteConfig;
@@ -26,11 +26,8 @@ export default function RootLayout({
   return (
     <ClerkProvider
       appearance={{
-        layout: {
-          logoImageUrl: "/favicon.ico",
-        },
         variables: {
-          colorPrimary: "#22C55E",
+          colorPrimary: "#1e3a8a",
         },
       }}
       afterSignOutUrl="/"

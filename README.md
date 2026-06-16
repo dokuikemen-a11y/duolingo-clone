@@ -1,324 +1,271 @@
 <a name="readme-top"></a>
 
-# Lingo - Interactive platform for language learning.
+# DokuGo - Gamified Language Learning
 
-![Lingo - Interactive platform for language learning.](/.github/images/img_main.png "Lingo - Interactive platform for language learning.")
+Learn Japanese, English, Chinese, and Korean through short daily battles.
 
-[![Ask Me Anything!](https://flat.badgen.net/static/Ask%20me/anything?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy "Ask Me Anything!")
-[![GitHub license](https://flat.badgen.net/github/license/sanidhyy/duolingo-clone?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/duolingo-clone/blob/main/LICENSE "GitHub license")
-[![Maintenance](https://flat.badgen.net/static/Maintained/yes?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/duolingo-clone/commits/main "Maintenance")
-[![GitHub branches](https://flat.badgen.net/github/branches/sanidhyy/duolingo-clone?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/duolingo-clone/branches "GitHub branches")
-[![Github commits](https://flat.badgen.net/github/commits/sanidhyy/duolingo-clone?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/duolingo-clone/commits "Github commits")
-[![GitHub issues](https://flat.badgen.net/github/issues/sanidhyy/duolingo-clone?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/duolingo-clone/issues "GitHub issues")
-[![GitHub pull requests](https://flat.badgen.net/github/prs/sanidhyy/duolingo-clone?icon=github&color=black&scale=1.01)](https://github.com/sanidhyy/duolingo-clone/pulls "GitHub pull requests")
-[![Vercel status](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://lingo-clone.vercel.app/ "Vercel status")
+**Vietnamese Tagline:** Học Nhật, Anh, Trung, Hàn mỗi ngày qua các thử thách ngắn.
 
 <!-- Table of Contents -->
 <details>
-
 <summary>
 
-# :notebook_with_decorative_cover: Table of Contents
+# 📖 Table of Contents
 
 </summary>
 
-- [Folder Structure](#bangbang-folder-structure)
-- [Getting Started](#toolbox-getting-started)
-- [Screenshots](#camera-screenshots)
-- [Tech Stack](#gear-tech-stack)
-- [Stats](#wrench-stats)
-- [Contribute](#raised_hands-contribute)
-- [Acknowledgements](#gem-acknowledgements)
-- [Buy Me a Coffee](#coffee-buy-me-a-coffee)
-- [Follow Me](#rocket-follow-me)
-- [Learn More](#books-learn-more)
-- [Deploy on Vercel](#page_with_curl-deploy-on-vercel)
-- [Give A Star](#star-give-a-star)
-- [Star History](#star2-star-history)
-- [Give A Star](#star-give-a-star)
+- [About](#about)
+- [Features](#features)
+- [Folder Structure](#folder-structure)
+- [Getting Started](#getting-started)
+- [Tech Stack](#tech-stack)
+- [Contribute](#contribute)
+- [License](#license)
 
 </details>
 
-## :bangbang: Folder Structure
+## About
 
-Here is the folder structure of this app.
+**DokuGo** is a gamified language learning platform designed for Vietnamese learners who want to master:
+- 🇯🇵 Japanese
+- 🇬🇧 English
+- 🇨🇳 Chinese
+- 🇰🇷 Korean
 
-<!--- FOLDER_STRUCTURE_START --->
-```bash
-duolingo-clone/
-  |- actions/
-    |-- challenge-progress.ts
-    |-- user-progress.ts
-    |-- user-subscription.ts
-  |- app/
-    |-- (auth)/
-    |-- (main)/
-    |-- (marketing)/
-    |-- admin/
-    |-- api/
-    |-- lesson/
-    |-- apple-icon.png
-    |-- favicon.ico
-    |-- globals.css
-    |-- icon1.png
-    |-- icon2.png
-    |-- layout.tsx
-  |- components/
-    |-- modals/
-    |-- ui/
-    |-- banner.tsx
-    |-- feed-wrapper.tsx
-    |-- mobile-header.tsx
-    |-- mobile-sidebar.tsx
-    |-- promo.tsx
-    |-- quests.tsx
-    |-- sidebar-item.tsx
-    |-- sidebar.tsx
-    |-- sticky-wrapper.tsx
-    |-- user-progress.tsx
-  |- config/
-    |-- index.ts
-  |- db/
-    |-- drizzle.ts
-    |-- queries.ts
-    |-- schema.ts
-  |- lib/
-    |-- admin.ts
-    |-- stripe.ts
-    |-- utils.ts
-  |- public/
-  |- scripts/
-    |-- prod.ts
-  |- store/
-    |-- use-exit-modal.ts
-    |-- use-hearts-modal.ts
-    |-- use-practice-modal.ts
-  |- .env.example
-  |- .env/.env.local
-  |- .gitignore
-  |- .prettierrc.json
-  |- bun.lock
-  |- components.json
-  |- constants.ts
-  |- drizzle.config.ts
-  |- environment.d.ts
-  |- eslint.config.mjs
-  |- next.config.ts
-  |- package.json
-  |- postcss.config.js
-  |- proxy.ts
-  |- tailwind.config.ts
-  |- tsconfig.json
-  |- vercel.ts
-```
-<!--- FOLDER_STRUCTURE_END --->
+The app combines engaging gamification mechanics with structured language lessons, allowing users to learn through short daily challenges and battles. Earn points, unlock achievements, track progress, and compete on leaderboards as you master new languages.
 
-<br />
+## Features
 
-## :toolbox: Getting Started
+✨ **Gamified Learning Experience**
+- Short, daily language challenges
+- Battle-based learning mechanics
+- Hearts system for engagement
+- Streaks and progress tracking
+- Leaderboards and rankings
 
-1. Make sure **Git** and **NodeJS** is installed.
-2. Clone this repository to your local computer.
-3. Create `.env` file in **root** directory.
-4. Contents of `.env`:
+📚 **Structured Curriculum**
+- Multi-unit courses for each language
+- Themed lessons (Nouns, Verbs, Adjectives, Phrases, Sentences)
+- Progressive difficulty levels
+- Multiple challenge types
 
-```env
-# .env
+🎁 **Progression & Rewards**
+- XP-based progression system
+- In-app currency and shop
+- Quests and daily challenges
+- Achievement tracking
 
-# disabled next.js telemetry
-NEXT_TELEMETRY_DISABLED=1
+🛠️ **Admin Dashboard**
+- Content management
+- Course and lesson creation
+- Challenge authoring
+- User progress monitoring
 
-# clerk auth keys
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-CLERK_SECRET_KEY=sk_test_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
-# neon db uri
-DATABASE_URL="postgresql://<user>:<password>@<host>:<post>/lingo?sslmode=require"
-
-# stripe api key and webhook
-STRIPE_API_SECRET_KEY=sk_test_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-STRIPE_WEBHOOK_SECRET=whsec_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
-# public app url
-NEXT_PUBLIC_APP_URL=http://localhost:3000
-
-# clerk admin user id(s) separated by comma and space (, )
-CLERK_ADMIN_IDS="user_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-# or CLERK_ADMIN_IDS="user_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx, user_xxxxxxxxxxxxxxxxxxxxxx" for multiple admins.
-
-```
-
-5. Obtain Clerk Authentication Keys
-   1. **Source**: Clerk Dashboard or Settings Page
-   2. **Procedure**:
-      - Log in to your Clerk account.
-      - Navigate to the dashboard or settings page.
-      - Look for the section related to authentication keys.
-      - Copy the `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` and `CLERK_SECRET_KEY` provided in that section.
-
-6. Retrieve Neon Database URI
-   1. **Source**: Database Provider (e.g., Neon, PostgreSQL)
-   2. **Procedure**:
-      - Access your database provider's platform or configuration.
-      - Locate the database connection details.
-      - Replace `<user>`, `<password>`, `<host>`, and `<port>` placeholders in the URI with your actual database credentials.
-      - Ensure to include `?sslmode=require` at the end of the URI for SSL mode requirement.
-
-7. Fetch Stripe API Key and Webhook Secret
-   1. **Source**: Stripe Dashboard
-   2. **Procedure**:
-      - Log in to your Stripe account.
-      - Navigate to the dashboard or API settings.
-      - Find the section related to API keys and webhook secrets.
-      - Copy the `STRIPE_API_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`.
-
-8. Specify Public App URL
-   1. **Procedure**:
-      - Replace `http://localhost:3000` with the URL of your deployed application.
-
-9. Identify Clerk Admin User IDs
-   1. **Source**: Clerk Dashboard or Settings Page
-   2. **Procedure**:
-      - Log in to your Clerk account.
-      - Navigate to the dashboard or settings page.
-      - Find the section related to admin user IDs.
-      - Copy the user IDs provided, ensuring they are separated by commas and spaces.
-
-10. Save and Secure:
-    - Save the changes to the `.env` file.
-
-11. Install Project Dependencies using `bun install --legacy-peer-deps`.
-
-12. Run the Seed Script:
-
-In the same terminal, run the following command to execute the seed script:
+## Folder Structure
 
 ```bash
-bun run db:push && bun run db:prod
+dokugo/
+  ├── actions/
+  │   ├── challenge-progress.ts
+  │   ├── user-progress.ts
+  │   └── user-subscription.ts
+  ├── app/
+  │   ├── (auth)/              # Authentication pages
+  │   ├── (main)/              # Main app routes
+  │   ├── (marketing)/         # Marketing pages
+  │   ├── admin/               # Admin dashboard
+  │   ├── api/                 # API routes
+  │   ├── lesson/              # Lesson pages
+  │   ├── globals.css
+  │   └── layout.tsx
+  ├── components/
+  │   ├── modals/              # Modal dialogs
+  │   ├── ui/                  # UI components
+  │   └── [component files]
+  ├── config/
+  │   └── index.ts             # App configuration
+  ├── db/
+  │   ├── drizzle.ts           # Database client
+  │   ├── queries.ts           # Database queries
+  │   └── schema.ts            # Database schema
+  ├── lib/
+  │   ├── admin.ts             # Admin utilities
+  │   ├── stripe.ts            # Stripe integration
+  │   └── utils.ts             # Helper utilities
+  ├── public/                  # Static assets
+  ├── scripts/
+  │   └── prod.ts              # Database seeding script
+  ├── store/                   # Zustand stores
+  └── [config files]
 ```
 
-This command uses `bun` to execute the Typescript file (`scripts/prod.ts`) and writes challenges data in database.
+## Getting Started
 
-13. Verify Data in Database:
+### Prerequisites
+- **Git** and **Node.js** (v18+)
+- **bun** package manager
+- PostgreSQL database (via Neon)
+- Clerk account (authentication)
+- Stripe account (payments)
 
-Once the script completes, check your database to ensure that the challenges data has been successfully seeded.
+### Installation
 
-14. Now app is fully configured 👍 and you can start using this app using either one of `bun dev`.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/yourusername/dokugo.git
+   cd dokugo
+   ```
 
-**NOTE:** Please make sure to keep your API keys and configuration values secure and do not expose them publicly.
+2. **Create `.env` file** in the root directory with the following:
+   ```env
+   # Telemetry
+   NEXT_TELEMETRY_DISABLED=1
 
-## :camera: Screenshots
+   # Clerk Auth
+   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_...
+   CLERK_SECRET_KEY=sk_test_...
 
-![Modern UI/UX](/.github/images/img1.png "Modern UI/UX")
+   # Neon PostgreSQL Database
+   DATABASE_URL="postgresql://<user>:<password>@<host>:<port>/dokugo?sslmode=require"
 
-![Quests](/.github/images/img2.png "Quests")
+   # Stripe
+   STRIPE_API_SECRET_KEY=sk_test_...
+   STRIPE_WEBHOOK_SECRET=whsec_...
 
-![Shop](/.github/images/img3.png "Shop")
+   # App Configuration
+   NEXT_PUBLIC_APP_URL=http://localhost:3000
+   CLERK_ADMIN_IDS="user_..."
+   ```
 
-## :gear: Tech Stack
+3. **Install dependencies:**
+   ```bash
+   bun install --legacy-peer-deps
+   ```
 
-[![React JS](https://skillicons.dev/icons?i=react "React JS")](https://react.dev/ "React JS") [![Next JS](https://skillicons.dev/icons?i=next "Next JS")](https://nextjs.org/ "Next JS") [![Typescript](https://skillicons.dev/icons?i=ts "Typescript")](https://www.typescriptlang.org/ "Typescript") [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")](https://tailwindcss.com/ "Tailwind CSS") [![Vercel](https://skillicons.dev/icons?i=vercel "Vercel")](https://vercel.app/ "Vercel") [![Postgresql](https://skillicons.dev/icons?i=postgres "Postgresql")](https://www.postgresql.org/ "Postgresql")
+4. **Set up the database:**
+   ```bash
+   bun run db:push
+   ```
 
-## :wrench: Stats
+5. **Seed the database with courses and lessons:**
+   ```bash
+   bun run db:prod
+   ```
 
-[![Stats for Lingo](/.github/images/stats.svg "Stats for Lingo")](https://pagespeed.web.dev/analysis?url=https://lingo-clone.vercel.app/ "Stats for Lingo")
+6. **Start the development server:**
+   ```bash
+   bun run dev
+   ```
 
-## :raised_hands: Contribute
+   The app will be available at `http://localhost:3000`
 
-You might encounter some bugs while using this app. You are more than welcome to contribute. Just submit changes via pull request and I will review them before merging. Make sure you follow community guidelines.
+### Environment Variables Reference
 
-## :gem: Acknowledgements
+| Variable | Description |
+|----------|-------------|
+| `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` | Public Clerk key (Client-side) |
+| `CLERK_SECRET_KEY` | Secret Clerk key (Server-side) |
+| `DATABASE_URL` | PostgreSQL connection string |
+| `STRIPE_API_SECRET_KEY` | Stripe secret API key |
+| `STRIPE_WEBHOOK_SECRET` | Stripe webhook secret |
+| `NEXT_PUBLIC_APP_URL` | Public application URL |
+| `CLERK_ADMIN_IDS` | Admin user IDs (comma-separated) |
 
-Useful resources and dependencies that are used in Lingo.
+## Tech Stack
 
-- Special Thanks to Code with Antonio: https://codewithantonio.com/
-- Kenney Assets: https://kenney.nl/
-- Freesound: https://freesound.org/
-- Elevenlabs AI: https://elevenlabs.io/
-- Flagpack: https://flagpack.xyz/
-<!--- DEPENDENCIES_START --->
-- [@clerk/nextjs](https://www.npmjs.com/package/@clerk/nextjs): ^7.4.3
-- [@eslint/eslintrc](https://www.npmjs.com/package/@eslint/eslintrc): ^3
-- [@neondatabase/serverless](https://www.npmjs.com/package/@neondatabase/serverless): ^1.1.0
-- [@radix-ui/react-avatar](https://www.npmjs.com/package/@radix-ui/react-avatar): ^1.1.11
-- [@radix-ui/react-dialog](https://www.npmjs.com/package/@radix-ui/react-dialog): ^1.1.15
-- [@radix-ui/react-progress](https://www.npmjs.com/package/@radix-ui/react-progress): ^1.1.8
-- [@radix-ui/react-separator](https://www.npmjs.com/package/@radix-ui/react-separator): ^1.1.9
-- [@radix-ui/react-slot](https://www.npmjs.com/package/@radix-ui/react-slot): ^1.2.4
-- [@types/node](https://www.npmjs.com/package/@types/node): ^25.9.1
-- [@types/react](https://www.npmjs.com/package/@types/react): ^19.2.17
-- [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): ^19.2.3
-- [@vercel/config](https://www.npmjs.com/package/@vercel/config): ^0.5.0
-- [autoprefixer](https://www.npmjs.com/package/autoprefixer): ^10.5.0
-- [class-variance-authority](https://www.npmjs.com/package/class-variance-authority): ^0.7.1
-- [clsx](https://www.npmjs.com/package/clsx): ^2.1.0
-- [dotenv](https://www.npmjs.com/package/dotenv): ^17.4.2
-- [drizzle-kit](https://www.npmjs.com/package/drizzle-kit): ^0.31.10
-- [drizzle-orm](https://www.npmjs.com/package/drizzle-orm): ^0.45.2
-- [eslint](https://www.npmjs.com/package/eslint): ^10
-- [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.2.6
-- [eslint-config-prettier](https://www.npmjs.com/package/eslint-config-prettier): ^10.1.8
-- [lucide-react](https://www.npmjs.com/package/lucide-react): ^1.14.0
-- [next](https://www.npmjs.com/package/next): ^16.2.9
-- [pg](https://www.npmjs.com/package/pg): ^8.21.0
-- [postcss](https://www.npmjs.com/package/postcss): ^8
-- [prettier](https://www.npmjs.com/package/prettier): ^3.8.3
-- [prettier-plugin-tailwindcss](https://www.npmjs.com/package/prettier-plugin-tailwindcss): ^0.8.0
-- [ra-data-simple-rest](https://www.npmjs.com/package/ra-data-simple-rest): ^5.14.7
-- [react](https://www.npmjs.com/package/react): ^19.2.7
-- [react-admin](https://www.npmjs.com/package/react-admin): ^4.16.20
-- [react-circular-progressbar](https://www.npmjs.com/package/react-circular-progressbar): ^2.2.0
-- [react-confetti](https://www.npmjs.com/package/react-confetti): ^6.4.0
-- [react-dom](https://www.npmjs.com/package/react-dom): ^19.2.6
-- [react-use](https://www.npmjs.com/package/react-use): ^17.6.1
-- [sonner](https://www.npmjs.com/package/sonner): ^2.0.7
-- [stripe](https://www.npmjs.com/package/stripe): ^22.2.0
-- [tailwind-merge](https://www.npmjs.com/package/tailwind-merge): ^3.6.0
-- [tailwindcss](https://www.npmjs.com/package/tailwindcss): ^3.4.19
-- [tailwindcss-animate](https://www.npmjs.com/package/tailwindcss-animate): ^1.0.7
-- [tsx](https://www.npmjs.com/package/tsx): ^4.22.4
-- [typescript](https://www.npmjs.com/package/typescript): ^6
-- [zustand](https://www.npmjs.com/package/zustand): ^5.0.14
+**Frontend:**
+- [React](https://react.dev/) - UI library
+- [Next.js](https://nextjs.org/) - React framework
+- [TypeScript](https://www.typescriptlang.org/) - Type safety
+- [Tailwind CSS](https://tailwindcss.com/) - Styling
+- [shadcn/ui](https://ui.shadcn.com/) - UI components
+- [Lucide React](https://lucide.dev/) - Icons
 
-<!--- DEPENDENCIES_END --->
+**Backend:**
+- [Next.js API Routes](https://nextjs.org/docs/api-routes/introduction) - Serverless functions
+- [Drizzle ORM](https://orm.drizzle.team/) - Database ORM
+- [PostgreSQL](https://www.postgresql.org/) - Database
+- [Neon](https://neon.tech/) - PostgreSQL hosting
 
-## :coffee: Buy Me a Coffee
+**Authentication & Payments:**
+- [Clerk](https://clerk.com/) - Authentication
+- [Stripe](https://stripe.com/) - Payment processing
 
-[<img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" width="200" />](https://www.buymeacoffee.com/sanidhy "Buy me a Coffee")
+**Deployment:**
+- [Vercel](https://vercel.com/) - App hosting
 
-## :rocket: Follow Me
+**Development:**
+- [ESLint](https://eslint.org/) - Code linting
+- [Prettier](https://prettier.io/) - Code formatting
 
-[![Follow Me](https://img.shields.io/github/followers/sanidhyy?style=social&label=Follow&maxAge=2592000)](https://github.com/sanidhyy "Follow Me")
-[![Tweet about this project](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fx.com%2F_sanidhyy)](https://x.com/intent/tweet?text=Check+out+this+amazing+app:&url=https%3A%2F%2Fgithub.com%2Fsanidhyy%2Fduolingo-clone "Tweet about this project")
+## Core Commands
 
-## :books: Learn More
+```bash
+# Development
+bun run dev           # Start dev server with Turbopack
+bun run build         # Build for production
+bun run start         # Start production server
 
-To learn more about Next.js, take a look at the following resources:
+# Database
+bun run db:push       # Push schema changes to database
+bun run db:prod       # Seed database with courses/lessons
+bun run db:studio     # Open Drizzle Studio for DB management
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Code Quality
+bun run lint          # Run ESLint
+bun run lint:fix      # Fix ESLint issues
+bun run format        # Check formatting with Prettier
+bun run format:fix    # Fix formatting with Prettier
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Project Structure Notes
 
-## :page_with_curl: Deploy on Vercel
+- **Database:** Uses Drizzle ORM with PostgreSQL (Neon)
+- **Authentication:** Clerk handles user auth and session management
+- **Payments:** Stripe integration for premium features
+- **State Management:** Zustand for client-side stores
+- **UI Components:** shadcn/ui built on Radix UI
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Supported Languages
 
-Check out [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+DokuGo currently supports learning:
+1. **Japanese** (日本語)
+2. **English** (英語)
+3. **Chinese** (中文)
+4. **Korean** (한국어)
 
-## :star: Give A Star
+## Contributing
 
-You can also give this repository a star to show more people and they can use this repository.
+Contributions are welcome! Please follow these steps:
 
-## :star2: Star History
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-<a href="https://star-history.com/#sanidhyy/duolingo-clone&Timeline">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=sanidhyy/duolingo-clone&type=Timeline&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=sanidhyy/duolingo-clone&type=Timeline" />
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=sanidhyy/duolingo-clone&type=Timeline" />
-</picture>
-</a>
+Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for more details.
 
-<br />
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+## Code of Conduct
+
+This project and everyone participating in it is governed by the [DokuGo Code of Conduct](./CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
+
+## Support
+
+If you have questions or need help:
+- Open an issue on [GitHub Issues](https://github.com/yourusername/dokugo/issues)
+- Check existing documentation
+
+---
+
+<div align="center">
+
+**Happy Learning with DokuGo! 🚀**
+
+[Back to top](#readme-top)
+
+</div>
